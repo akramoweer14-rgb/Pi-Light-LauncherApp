@@ -1,0 +1,6 @@
+{
+  "name": "PiDeck",
+  "description": "A lightweight launcher app for quick access to Pi Network apps, PiNet web experiences, and ecosystem tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

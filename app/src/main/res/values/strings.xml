@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">PiDeck</string>
+    <string name="tagline">Instant Pi Ecosystem Launcher</string>
+    <string name="search_placeholder">Search Pi apps, wallet, KYC, dApps…</string>
+    <string name="companion_status_title">Pi Companion Apps</string>
+    <string name="installed_badge">Installed</string>
+    <string name="get_app_badge">Get App</string>
+    <string name="pinned_dock_title">Pinned Quick Dock</string>
+    <string name="recent_launches_title">Recent Launches</string>
+    <string name="all_apps_title">Pi Apps &amp; Features</string>
+    <string name="add_custom_shortcut">Add dApp</string>
+    <string name="settings_title">Launcher Preferences</string>
+    <string name="empty_search_title">No matching Pi apps</string>
+    <string name="empty_search_subtitle">Try another keyword or add a custom PiNet dApp shortcut.</string>
+    <string name="cd_search_clear">Clear search</string>
+    <string name="cd_settings">Launcher settings</string>
+    <string name="cd_toggle_layout">Toggle grid or list view</string>
+    <string name="cd_add_shortcut">Add custom Pi shortcut</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_open_external">Open in browser</string>
+    <string name="cd_refresh">Reload page</string>
+</resources>
